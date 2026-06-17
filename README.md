@@ -1,7 +1,7 @@
 # ToDo App with JWT Authentication
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hyper-lynn/ToDoAppwithJWT/main/banner.png" alt="Go ToDo App Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/hyper-lynn/ToDoAppwithJWT/main/jpg.png" alt="Go ToDo App Banner" width="100%">
 </p>
 
 A secure and lightweight RESTful API ToDo Application built with Go (Golang). This project implements a clean architecture and features user authentication and authorization using **JWT (JSON Web Token)**.

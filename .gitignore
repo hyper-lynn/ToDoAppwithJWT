@@ -1,0 +1,27 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries (built with `go test -c`)
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Common build directories 
+bin/
+dist/
+
+# Development / Environment variables
+.env
+.env.*
+
+# IDE specific settings (Optional - keep your repo clean)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj

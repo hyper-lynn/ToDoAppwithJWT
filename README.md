@@ -56,7 +56,7 @@ The project comes pre-configured with .air.toml. If you have Air installed, simp
 air
 ```
 
-###📂 Project Structure
+### 📂 Project Structure
 ```plaintext
 ├── cmd/
 │   └── api/             # Main entry point of the application (main.go)
